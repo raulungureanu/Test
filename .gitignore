@@ -1,0 +1,40 @@
+﻿## [ Build Results ]
+# Ignoră folderele unde se compilează codul
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## [ Visual Studio ]
+# Ignoră baza de date uriașă și setările locale ale IDE-ului
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## [ NuGet Packages ]
+# Nu salvăm librăriile externe pe Git; .NET le va descărca singur (Restore)
+*.nuget.props
+*.nuget.targets
+packages/
+
+## [ Testing ]
+# Rezultatele testelor și fișierele de log
+TestResults/
+*.log
+
+## [ Operating System ]
+# Gunoaie de Windows sau Mac
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## [ WPF Specific ]
+# Fișiere temporare generate pentru XAML
+*.g.cs
+*.g.i.cs
+*.lref

@@ -1,0 +1,17 @@
+﻿<Window x:Class="TestWpf1Raul.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="My Multi-Tab App" Height="450" Width="800">
+    <Grid>
+        <TabControl x:Name="MyTabControl" SelectionChanged="MyTabControl_SelectionChanged" MouseDown="MyTabControl_MouseDown">
+            <TabItem Header="Cat Explorer">
+                <StackPanel VerticalAlignment="Center">
+                    <Image x:Name="ImaginePisica" Height="200" Width="300"/>
+                    <Button Content="Get Cat" Click="Get_Cat_Pic" Width="100" Margin="10"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem x:Name="PlusTab" Header="+" FontWeight="Bold" Background="LightGreen"/>
+        </TabControl>
+    </Grid>
+</Window>
